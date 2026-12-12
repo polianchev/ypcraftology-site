@@ -2,6 +2,11 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
+<script>
+(function(w,d,s,u){if(w.oaiq)return;var q=function(){q.q.push(arguments)};q.q=[];w.oaiq=q;var js=d.createElement(s);js.async=true;js.src=u;var f=d.getElementsByTagName(s)[0];f.parentNode.insertBefore(js,f)})(window,document,"script","https://bzrcdn.openai.com/sdk/oaiq.min.js");
+oaiq("init",{pixelId:"GFngsmQUvgdPED4WUVWmEH"});
+oaiq("measure","page_viewed",{type:"contents"});
+</script>
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Local Handyman &amp; Home Repairs in Orange County | YP Craftology</title>
 <meta name="description" content="Interior painting and lime wash, faucet and fixture installs, lighting and ceiling fans, furniture assembly and small home repairs across Orange County, CA. Text a photo for a free quote: (949) 731-8514.">
@@ -399,6 +404,11 @@ footer a{color:#fff}
     window.dataLayer = window.dataLayer || [];
     window.dataLayer.push(Object.assign({event:name}, params));
     if (typeof window.gtag === 'function') window.gtag('event', name, params);
+    // OpenAI Ads pixel: form submit is the standard lead event, call/text clicks are custom events.
+    if (typeof window.oaiq === 'function') {
+      if (name === 'quote_form_submit') window.oaiq('measure', 'lead_created', {type: 'customer_action'});
+      else if (name === 'call_click' || name === 'text_click') window.oaiq('measure', 'custom', {type: 'custom'}, {custom_event_name: name});
+    }
   }
   document.addEventListener('click', function(e){
     var a = e.target.closest('[data-track]');
