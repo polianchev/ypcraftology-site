@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://ypcraftology.com/sitemap.xml
