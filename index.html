@@ -17,7 +17,8 @@ oaiq("measure","page_viewed",{type:"contents"});
 <meta property="og:url" content="https://ypcraftology.com/">
 <meta property="og:image" content="https://ypcraftology.com/assets/img/hero-closet-system.jpg">
 <meta name="theme-color" content="#202629">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%23202629'/%3E%3Cpath d='M18 18l14 18 14-18M32 36v12' fill='none' stroke='%23F7F5F0' stroke-width='7' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
+<link rel="icon" type="image/png" href="/assets/img/logo-192.png">
+<link rel="apple-touch-icon" href="/assets/img/logo-192.png">
 <link rel="preload" href="assets/fonts/manrope.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="assets/fonts/inter.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" as="image" href="assets/img/hero-closet-system.webp">
@@ -30,6 +31,7 @@ oaiq("measure","page_viewed",{type:"contents"});
   "url": "https://ypcraftology.com/",
   "telephone": "+1-949-731-8514",
   "image": "https://ypcraftology.com/assets/img/hero-closet-system.jpg",
+  "logo": "https://ypcraftology.com/assets/img/logo.png",
   "description": "Handyman and home repair service in Orange County, California: interior painting and lime wash, faucet and bathroom fixture installation, light fixtures and ceiling fans, furniture assembly, fireplace finishing and small home repairs.",
   "address": { "@type": "PostalAddress", "addressLocality": "Irvine", "addressRegion": "CA", "postalCode": "92618", "addressCountry": "US" },
   "areaServed": [
@@ -88,7 +90,7 @@ section{padding:96px 0}
 .top .wrap{display:flex;align-items:center;gap:28px;min-height:72px}
 .brand{display:flex;align-items:center;gap:12px;text-decoration:none;margin-right:auto}
 .brand i{width:40px;height:40px;border-radius:12px;background:var(--primary);display:grid;place-items:center;flex:none}
-.brand i svg{width:22px;height:22px}
+.brand i{overflow:hidden}.brand i img{width:100%;height:100%;display:block}
 .brand b{font:700 1.08rem/1.1 var(--display);letter-spacing:-.02em;display:block}
 .brand small{display:block;font:500 .78rem/1.3 var(--body);color:var(--text-muted)}
 .nav{display:flex;gap:30px;font-weight:500;font-size:.95rem}
@@ -235,7 +237,7 @@ footer a{color:#fff}
 <header class="top">
   <div class="wrap">
     <a class="brand" href="#top" aria-label="YP Craftology Home Services, home">
-      <i><svg viewBox="0 0 24 24" fill="none" stroke="#F7F5F0" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M6 6l6 8 6-8M12 14v5"/></svg></i>
+      <i><img src="assets/img/logo-192.png" alt="YP Craftology logo" width="40" height="40"></i>
       <span><b>YP Craftology</b><small>Home Services · Orange County</small></span>
     </a>
     <nav class="nav" aria-label="Sections">
